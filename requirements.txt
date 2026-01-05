@@ -1,0 +1,12 @@
+# Python dependencies for EmailAgentCore
+# Updated: January 5, 2026 - Enhanced features
+
+# Core dependencies
+pyyaml>=6.0                    # YAML configuration parsing
+openai>=1.0.0                  # OpenAI API client
+python-dotenv>=1.0.0           # Environment variable management
+
+# Optional: For future enhancements
+# chromadb>=0.4.0              # Vector database for RAG (uncomment when implementing)
+# numpy>=1.24.0                # Numerical computations (for analytics)
+# pandas>=2.0.0                # Data analysis (for advanced analytics)
